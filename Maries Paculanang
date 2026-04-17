@@ -1,0 +1,132 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <title>My Personal Profile</title>  
+    <style>  
+        body {  
+            font-family: Arial;  
+            margin: 0;  
+            background-color: #f4f4f4;  
+        }  nav {  
+        background: #333;  
+        padding: 10px;  
+        text-align: center;  
+    }  
+
+    nav a {  
+        color: white;  
+        margin: 10px;  
+        text-decoration: none;  
+    }  
+
+    nav a:hover {  
+        color: yellow;  
+    }  
+
+    .container {  
+        padding: 20px;  
+    }  
+
+    img {  
+        width: 150px;  
+        border-radius: 50%;  
+    }  
+
+    table {  
+        width: 100%;  
+        border-collapse: collapse;  
+        margin-top: 10px;  
+    }  
+
+    table, th, td {  
+        border: 1px solid black;  
+    }  
+
+    th, td {  
+        padding: 10px;  
+        text-align: center;  
+    }  
+
+    form input, form textarea {  
+        width: 100%;  
+        padding: 10px;  
+        margin: 5px 0;  
+    }  
+
+    button {  
+        padding: 10px;  
+        background: green;  
+        color: white;  
+        border: none;  
+    }  
+</style>
+
+</head>  
+<body>  <nav>  
+    <a href="#about">About</a>  
+    <a href="#skills">Skills</a>  
+    <a href="#contact">Contact</a>  
+</nav>  <div class="container">  <center>  
+    <a href="https://www.facebook.com" target="_blank">  
+          
+        <img src="Maries.jpg" alt="Profile">  
+    </a>  
+      
+    <h2>Maries Paculanang</h2>  
+</center>  
+
+<section id="about">  
+    <h2>About Me</h2>  
+    <p>  
+        I am a hardworking student with experience from my work immersion.  
+        I can follow instructions, work well with others, and adapt quickly.  
+    </p>  
+</section>  
+
+<section id="skills">  
+    <h2>My Skills</h2>  
+    <table>  
+        <tr>  
+            <th>Skill</th>  
+            <th>Level</th>  
+        </tr>  
+        <tr>  
+            <td>Communication</td>  
+            <td>Good</td>  
+        </tr>  
+        <tr>  
+            <td>Teamwork</td>  
+            <td>Good</td>  
+        </tr>  
+        <tr>  
+            <td>Time Management</td>  
+            <td>Average</td>  
+        </tr>  
+    </table>  
+</section>  
+
+<section id="contact">  
+    <h2>Contact Me</h2>  
+    <form onsubmit="return validateForm()">  
+        <input type="text" id="name" placeholder="Your Name" required>  
+        <input type="email" id="email" placeholder="Your Email" required>  
+        <textarea id="message" placeholder="Message" required></textarea>  
+        <button type="submit">Send</button>  
+    </form>  
+</section>
+
+</div>  <script>  
+function validateForm() {  
+    let name = document.getElementById("name").value;  
+    let email = document.getElementById("email").value;  
+  
+    if(name === "" || email === "") {  
+        alert("Please fill out all fields!");  
+        return false;  
+    }  
+  
+    alert("Message Sent!");  
+    return true;  
+}  
+</script>  </body>  
+</html>
